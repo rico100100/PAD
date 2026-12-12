@@ -8,11 +8,11 @@
   body {
     font-family: Arial, sans-serif;
     margin: 2rem;
-    background: #f7f9fc;
+    background: var(--vena-bg);
     color: #333;
   }
   h2 {
-    color: #1a4a72;
+    color: var(--vena-navy);
     margin-bottom: 1rem;
   }
   table {
@@ -22,7 +22,7 @@
     border: 1px solid #ddd;
     border-radius: 10px;
     overflow: hidden;
-    box-shadow: 0 2px 5px rgb(0 0 0 / 0.1);
+    box-shadow: var(--vena-shadow);
     margin-bottom: 1.5rem;
   }
   th, td {
@@ -32,7 +32,7 @@
     vertical-align: top;
   }
   th {
-    background-color: #1a4a72;
+    background-color: var(--vena-navy);
     color: white;
     font-weight: 600;
     text-align: left;
@@ -50,10 +50,14 @@
     cursor: help;
   }
 </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module">
+  <div class="vena-module-bar" role="navigation" aria-label="Catálogo">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a>
+  </div>
 <h2>Cuadro Comparativo: Calidad de Vida tras Amputación en Cirugía Vascular</h2>
-<table>
+<div class="vena-table" tabindex="0" role="region" aria-label="Tabla 1"><table>
   <thead>
     <tr>
       <th>Categoría</th>
@@ -114,7 +118,7 @@
       <td>Suckow et al. 2015<sup>2</sup></td>
     </tr>
   </tbody>
-</table>
+</table></div>
 
 <p class="footnote">
   <sup>1</sup> Silva JC, et al. Change in Domains that Influence Quality of Life after Amputation in Vascular Patients. 2021.<br/>

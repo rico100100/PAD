@@ -10,14 +10,14 @@ export default function App(){
   const location = useLocation();
   return (
     <AppProvider>
-      <header className="sticky top-0 z-40 backdrop-blur bg-white/70 border-b border-slate-200/60">
+      <header className="vena-hero sticky top-0 z-40 backdrop-blur bg-white/70 border-b border-slate-200/60">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4 flex items-center gap-3">
-          <div className="rounded-xl bg-brand-100 p-2 shadow-soft" aria-hidden="true">
-            <svg className="h-6 w-6" viewBox="0 0 24 24" fill="#2563eb" aria-hidden="true"><path d="M3 7a4 4 0 0 1 4-4h4.2a3 3 0 0 1 2.1.9l2.1 2.1A3 3 0 0 0 18.6 7H21a3 3 0 0 1 3 3v7a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6V7z"/></svg>
+          <div className="rounded-xl bg-brand-100 p-2 text-brand-700 shadow-soft" aria-hidden="true">
+            <svg className="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 7a4 4 0 0 1 4-4h4.2a3 3 0 0 1 2.1.9l2.1 2.1A3 3 0 0 0 18.6 7H21a3 3 0 0 1 3 3v7a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6V7z"/></svg>
           </div>
           <div className="flex-1 min-w-0">
-            <h1 className="text-lg sm:text-xl font-semibold tracking-tight truncate">GLASS (Infrainguinal) + GLASS-AI (Propuesto) + TASC</h1>
-            <p className="text-sm text-slate-600 truncate">PLAN • WIfI • TAP — calculadoras y algoritmo</p>
+            <h1 className="text-lg sm:text-xl font-semibold tracking-tight">GLASS (Infrainguinal) + GLASS-AI (Propuesto) + TASC</h1>
+            <p className="vena-hero-text text-sm text-slate-600">PLAN • WIfI • TAP — calculadoras y algoritmo</p>
           </div>
           <a href="#/algoritmo" className="hidden sm:inline-flex items-center gap-2 rounded-full bg-brand-600 text-white px-3 py-2 shadow-soft hover:shadow-softHover">
             <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 5l7 7H5l7-7zm0 7v7"/></svg>

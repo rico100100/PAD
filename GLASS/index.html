@@ -1,21 +1,22 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta charset="UTF-8">
   <title>GLASS: Flujograma, Tablas profesionales y Traducción</title>
   <style>
     body {
       font-family: Arial, sans-serif;
-      background: #f6faff;
-      color: #18304d;
+      background: var(--vena-bg);
+      color: var(--vena-ink);
       padding: 32px;
     }
     h1, h2, h3 {
-      color: #165a92;
+      color: var(--vena-navy);
       margin-bottom: 18px;
     }
     .nota, .nota-glass-stage {
-      background: #e4f3fa;
+      background: var(--vena-soft);
       border-left: 5px solid #5da2ed;
       padding: 14px;
       margin-bottom: 2em;
@@ -27,7 +28,7 @@
       border-collapse: collapse;
       width: 100%;
       background: #fff;
-      box-shadow: 0 3px 16px rgba(50,95,174,0.09);
+      box-shadow: var(--vena-shadow);
       margin-bottom: 2.5em;
     }
     th, td {
@@ -38,12 +39,12 @@
       min-width: 60px;
     }
     th {
-      background: #2978c6;
+      background: var(--vena-navy);
       color: #fff;
       font-weight: bold;
     }
     .th-stage {
-      background: #205892;
+      background: var(--vena-accent-hover);
       color: #e9f3fe;
       font-size: 1em;
     }
@@ -61,7 +62,7 @@
     }
     /* tabla de grados */
     .tabla-grados th, .tabla-grados td { text-align: left; font-size: 1em; }
-    .tabla-grados th { background: #2771b6; }
+    .tabla-grados th { background: var(--vena-navy); }
     /* === Celdas de Estadio personalizado === */
     .stage-I {
       background: #d4f8e2 !important;
@@ -98,8 +99,8 @@
       max-width: 500px;
     }
     .step {
-      background: #e1edfb;
-      border: 2.2px solid #2978c6;
+      background: var(--vena-soft);
+      border: 2.2px solid var(--vena-navy);
       border-radius: 12px;
       color: #144365;
       padding: 16px 25px;
@@ -124,14 +125,18 @@
       .flowchart-azul {max-width: 99%;}
     }
   </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module">
+  <div class="vena-module-bar" role="navigation" aria-label="Catálogo">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a>
+  </div>
 
 <h1>GLASS: Estadificación y Flujogramas</h1>
 
 <!-- TABLAS DE GRADOS FP e IP -->
 <h2>(A) Grado Femoropoplíteo (FP)</h2>
-<table class="tabla-grados">
+<div class="vena-table" tabindex="0" role="region" aria-label="Tabla 1"><table class="tabla-grados">
   <tr>
     <th colspan="2">Gradación Femoropoplítea (FP)</th>
   </tr>
@@ -155,10 +160,10 @@
     <th>4</th>
     <td>Oclusión total de la AFS &gt;20 cm; enfermedad poplítea &gt;5 cm o que se extiende hacia la trifurcación; cualquier CTO poplíteo.</td>
   </tr>
-</table>
+</table></div>
 
 <h2>(B) Grado Infrapoplíteo (IP)</h2>
-<table class="tabla-grados">
+<div class="vena-table" tabindex="0" role="region" aria-label="Tabla 2"><table class="tabla-grados">
   <tr>
     <th colspan="2">Gradación Infrapoplítea (IP)</th>
   </tr>
@@ -182,7 +187,7 @@
     <th>4</th>
     <td>Longitud total de la enfermedad arterial objetivo &gt;2/3; CTO &gt;1/3 (&gt;10 cm) de longitud (puede incluir origen de la arteria objetivo); cualquier CTO de tronco TP.</td>
   </tr>
-</table>
+</table></div>
 
 <div class="nota">
   <b>Notas:</b><br>
@@ -224,7 +229,7 @@
 
 <!-- TABLA GLASS: FP x IP -->
 <h2>Tabla GLASS según Grado FP e IP</h2>
-<table>
+<div class="vena-table" tabindex="0" role="region" aria-label="Tabla 3"><table>
   <tr>
     <th rowspan="2" class="th-stage">Grado FP</th>
     <th colspan="5" class="th-stage">Estadio GLASS Infrainguinal</th>
@@ -281,7 +286,7 @@
       <b>IP Grade</b>: 0 &nbsp;&nbsp; 1 &nbsp;&nbsp; 2 &nbsp;&nbsp; 3 &nbsp;&nbsp; 4
     </td>
   </tr>
-</table>
+</table></div>
 
 <div class="nota-glass-stage">
   <b>Definiciones de estadio GLASS:</b><br>

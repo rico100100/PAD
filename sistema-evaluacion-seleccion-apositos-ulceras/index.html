@@ -14,7 +14,7 @@
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: var(--vena-bg);
             color: #333;
             min-height: 100vh;
             padding: 20px;
@@ -25,12 +25,12 @@
             margin: 0 auto;
             background: white;
             border-radius: 15px;
-            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            box-shadow: var(--vena-shadow);
             overflow: hidden;
         }
 
         .header {
-            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            background: var(--vena-gradient);
             color: white;
             padding: 30px;
             text-align: center;
@@ -55,7 +55,7 @@
         }
 
         .evaluation-panel {
-            background: #f8f9fa;
+            background: var(--vena-bg);
             border-radius: 12px;
             padding: 25px;
             border: 1px solid #e9ecef;
@@ -73,9 +73,9 @@
 
         .section-title {
             font-size: 1.4rem;
-            color: #2c3e50;
+            color: var(--vena-navy);
             margin-bottom: 20px;
-            border-bottom: 3px solid #3498db;
+            border-bottom: 3px solid var(--vena-accent);
             padding-bottom: 10px;
             font-weight: 600;
         }
@@ -86,11 +86,11 @@
             padding: 20px;
             border-radius: 10px;
             border: 1px solid #dee2e6;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            box-shadow: var(--vena-shadow);
         }
 
         .form-group h3 {
-            color: #2c3e50;
+            color: var(--vena-navy);
             margin-bottom: 15px;
             font-size: 1.1rem;
             font-weight: 600;
@@ -119,13 +119,13 @@
         }
 
         .radio-option:hover {
-            border-color: #3498db;
-            background-color: #f8f9fa;
+            border-color: var(--vena-accent);
+            background-color: var(--vena-bg);
         }
 
         .radio-option.selected {
-            border-color: #3498db;
-            background-color: #e3f2fd;
+            border-color: var(--vena-accent);
+            background-color: var(--vena-soft);
         }
 
         .radio-option input[type="radio"] {
@@ -172,14 +172,14 @@
         }
 
         .recommendation-details {
-            background: #f8f9fa;
+            background: var(--vena-bg);
             padding: 20px;
             border-radius: 10px;
             margin-bottom: 20px;
         }
 
         .recommendation-details h5 {
-            color: #2c3e50;
+            color: var(--vena-navy);
             margin-bottom: 15px;
             font-size: 1.1rem;
         }
@@ -225,7 +225,7 @@
 
         .btn-calculate {
             width: 100%;
-            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+            background: var(--vena-gradient);
             color: white;
             border: none;
             padding: 15px 30px;
@@ -262,7 +262,7 @@
         }
 
         .abbreviations {
-            background: #f8f9fa;
+            background: var(--vena-bg);
             border: 1px solid #dee2e6;
             border-radius: 8px;
             padding: 20px;
@@ -270,7 +270,7 @@
         }
 
         .abbreviations h3 {
-            color: #2c3e50;
+            color: var(--vena-navy);
             margin-bottom: 15px;
             font-size: 1.1rem;
         }
@@ -289,7 +289,7 @@
         }
 
         .abbreviation-item strong {
-            color: #2c3e50;
+            color: var(--vena-navy);
         }
 
         @media (max-width: 768px) {
@@ -342,8 +342,12 @@
             font-size: 1.2rem;
         }
     </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module">
+  <div class="vena-module-bar" role="navigation" aria-label="Catálogo">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a>
+  </div>
     <div class="container">
         <header class="header">
             <h1>Sistema de Evaluación y Selección de Apósitos para Úlceras Cutáneas</h1>

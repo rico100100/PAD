@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta charset="UTF-8">
   <title>Comparativo de Estudios Clínicos Randomizados (2015–2025)</title>
   <style>
@@ -20,16 +21,16 @@
       text-align: left;
     }
     th {
-      background: #004080;
+      background: var(--vena-navy);
       color: #fff;
     }
     /* Alternancia solo para celdas intermedias (NO en primera ni última) */
     tbody tr:nth-child(even) td:not(:first-child):not(:last-child) {
-      background: #f0f8ff;
+      background: var(--vena-soft);
     }
     /* PRIMERA Y ÚLTIMA COLUMNA SIEMPRE AZUL INTENSO */
     td:first-child, td:last-child {
-      background: #0073e6 !important;
+      background: var(--vena-accent) !important;
       color: #fff;
       font-weight: bold;
     }
@@ -47,12 +48,16 @@
       font-weight: bold;
     }
   </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module">
+  <div class="vena-module-bar" role="navigation" aria-label="Catálogo">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a>
+  </div>
 
 <h1>Comparativo de Estudios Clínicos Randomizados (2015–2025)</h1>
 
-<table>
+<div class="vena-table" tabindex="0" role="region" aria-label="Tabla 1"><table>
   <thead>
     <tr>
       <th>Estudio / Año</th>
@@ -143,7 +148,7 @@
       </td>
     </tr>
   </tfoot>
-</table>
+</table></div>
 
 <dl class="siglas">
   <dt>CLTI</dt><dd>Critical Limb Threatening Ischaemia</dd>

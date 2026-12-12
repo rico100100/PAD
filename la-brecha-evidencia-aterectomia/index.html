@@ -24,7 +24,7 @@
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #f8f9fa;
+            background-color: var(--vena-bg);
             color: #343a40;
         }
         .section-title {
@@ -33,11 +33,11 @@
             line-height: 2.25rem;
             text-align: center;
             margin-bottom: 1rem;
-            color: #212529;
+            color: var(--vena-navy);
         }
         .section-subtitle {
             text-align: center;
-            max-width: 3xl;
+            max-width: 48rem;
             margin: 0 auto 3rem auto;
             font-size: 1.125rem;
             line-height: 1.75rem;
@@ -48,13 +48,14 @@
             font-weight: 600;
         }
         .nav-link:hover, .nav-link.active {
-            color: #007bff;
+            color: var(--vena-hover);
+            text-decoration: underline;
         }
         .card {
-            background-color: #ffffff;
-            border-radius: 0.5rem;
-            border: 1px solid #dee2e6;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            background-color: var(--vena-surface);
+            border-radius: var(--vena-radius);
+            border: 1px solid var(--vena-border);
+            box-shadow: var(--vena-shadow);
             padding: 1.5rem;
         }
         .details-content {
@@ -66,10 +67,14 @@
             max-height: 1000px; /* Sufficiently large value */
         }
     </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body class="antialiased">
+<body class="vena-module antialiased">
+  <div class="vena-module-bar" role="navigation" aria-label="Catálogo">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a>
+  </div>
 
-    <header class="bg-white/90 backdrop-blur-lg sticky top-0 z-50 border-b border-gray-200">
+    <header class="vena-hero bg-white/90 backdrop-blur-lg sticky top-0 z-50 border-b border-gray-200">
         <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
             <h1 class="text-xl font-bold text-[#212529]">Aterectomía: Revisión de Evidencia</h1>
             <div class="hidden md:flex space-x-8" id="nav-menu">

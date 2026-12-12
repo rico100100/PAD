@@ -7,7 +7,7 @@
 <style>
   body {
     font-family: Arial, sans-serif;
-    background: #f0f4f8;
+    background: var(--vena-bg);
     color: #222;
     margin: 2rem;
     display: flex;
@@ -15,7 +15,7 @@
     align-items: center;
   }
   h2 {
-    color: #1a4a72;
+    color: var(--vena-navy);
     margin-bottom: 1rem;
     text-align: center;
   }
@@ -29,16 +29,16 @@
   }
   .category-box {
     background: white;
-    border: 1px solid #ccc;
-    border-radius: 15px;
-    box-shadow: 0 3px 9px rgb(0 0 0 / 0.1);
+    border: 1px solid var(--vena-border);
+    border-radius: var(--vena-radius);
+    box-shadow: var(--vena-shadow);
     padding: 20px;
     width: 260px;
     box-sizing: border-box;
   }
   .category-box h3 {
     margin-top: 0;
-    color: #1a4a72;
+    color: var(--vena-navy);
     margin-bottom: 15px;
     font-size: 1.1rem;
     text-align: center;
@@ -49,8 +49,8 @@
     gap: 10px;
   }
   .option-button {
-    background: #f7f9fc;
-    border: 2px solid #ccc;
+    background: var(--vena-soft);
+    border: 2px solid var(--vena-border);
     border-radius: 10px;
     padding: 10px 15px;
     cursor: pointer;
@@ -59,31 +59,31 @@
     user-select: none;
   }
   .option-button:hover {
-    border-color: #1a4a72;
+    border-color: var(--vena-navy);
   }
   .option-button.selected {
-    background: #2a6bdb;
-    border-color: #1a4a72;
+    background: var(--vena-accent);
+    border-color: var(--vena-navy);
     color: white;
     font-weight: 600;
   }
   #resultado {
-    background: #1a4a72;
+    background: var(--vena-navy);
     color: white;
     font-weight: 600;
     padding: 1rem 2rem;
     border-radius: 12px;
     text-align: center;
     font-size: 1.25rem;
-    max-width: 900px;
-    width: 100%;
+    box-sizing: border-box;
+    width: min(900px, calc(100% - 2rem));
   }
   .footnote {
     font-size: 0.85rem;
     margin-top: 1rem;
     color: #555;
-    max-width: 900px;
-    width: 100%;
+    box-sizing: border-box;
+    width: min(900px, calc(100% - 2rem));
     text-align: center;
     line-height: 1.4;
   }
@@ -96,9 +96,16 @@
       width: 90%;
     }
   }
+
+.vena-module-bar { align-self: stretch; }
+  body > h2, body > p { margin-inline: 1rem; }
 </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module">
+  <div class="vena-module-bar" role="navigation" aria-label="Catálogo">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a>
+  </div>
 
 <h2>Calculadora Interactiva de Calidad de Vida tras Amputación Vascular</h2>
 <p style="max-width: 900px; text-align: center; margin-bottom: 2rem;">

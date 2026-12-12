@@ -795,12 +795,12 @@ body {
   font-family: var(--font-family);
   line-height: 1.6;
   color: var(--text-dark);
-  background-color: var(--very-light-blue);
+  background-color: var(--vena-bg);
 }
 
 /* Header */
 .header {
-  background: linear-gradient(135deg, var(--primary-blue) 0%, #1e5f7e 100%);
+  background: var(--vena-gradient);
   color: white;
   padding: var(--spacing-lg) 0;
   box-shadow: var(--shadow-lg);
@@ -923,6 +923,7 @@ body {
 /* Theory Section */
 .theory-content {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--spacing-xl);
 }
 
@@ -941,6 +942,7 @@ body {
 }
 
 .formula-display {
+  overflow-x: auto;
   background-color: var(--white);
   padding: var(--spacing-xl);
   border-radius: var(--radius-md);
@@ -990,7 +992,7 @@ body {
 
 .properties-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
   gap: var(--spacing-md);
 }
 
@@ -1081,7 +1083,7 @@ body {
 .reynolds-number, .flow-type {
   margin-bottom: var(--spacing-lg);
   padding: var(--spacing-lg);
-  background-color: var(--very-light-blue);
+  background-color: var(--vena-bg);
   border-radius: var(--radius-md);
 }
 
@@ -1258,7 +1260,7 @@ body {
 }
 
 .clinical-table thead {
-  background: linear-gradient(135deg, var(--primary-blue) 0%, #1e5f7e 100%);
+  background: var(--vena-gradient);
   color: white;
 }
 
@@ -1276,7 +1278,7 @@ body {
 }
 
 .clinical-table tbody tr:hover {
-  background-color: var(--very-light-blue);
+  background-color: var(--vena-bg);
 }
 
 .clinical-table tbody tr:nth-child(even) {

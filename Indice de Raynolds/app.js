@@ -5,11 +5,7 @@ document.addEventListener('DOMContentLoaded', function() {
     initializeCalculator();
     initializeNavigation();
     initializeTooltips();
-    
-    // MathJax configuration for formula rendering
-    if (window.MathJax) {
-        MathJax.typesetPromise();
-    }
+
 });
 
 // Reynolds Number Calculator

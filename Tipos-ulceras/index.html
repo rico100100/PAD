@@ -1,20 +1,21 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta charset="UTF-8">
   <title>Tipos de Úlceras</title>
   <style>
     body {
       font-family: 'Segoe UI', sans-serif;
       margin: 40px;
-      background-color: #f9f9f9;
+      background-color: var(--vena-bg);
       color: #333;
     }
 
     h1 {
       text-align: center;
       font-size: 36px;
-      color: #003366;
+      color: var(--vena-navy);
       margin-bottom: 30px;
     }
 
@@ -22,11 +23,11 @@
       width: 100%;
       border-collapse: collapse;
       background-color: #fff;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      box-shadow: var(--vena-shadow);
     }
 
     th {
-      background-color: #005b96;
+      background-color: var(--vena-navy);
       color: #fff;
       padding: 12px;
       font-size: 16px;
@@ -40,7 +41,7 @@
     }
 
     tr:nth-child(even) {
-      background-color: #f2f2f2;
+      background-color: var(--vena-soft);
     }
 
     strong {
@@ -54,7 +55,7 @@
 
     .leyenda h3 {
       font-size: 18px;
-      color: #003366;
+      color: var(--vena-navy);
     }
 
     .leyenda p {
@@ -66,12 +67,16 @@
       margin-top: 20px;
     }
   </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module">
+  <div class="vena-module-bar" role="navigation" aria-label="Catálogo">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a>
+  </div>
 
   <h1>Tipos de Úlceras</h1>
 
-  <table>
+  <div class="vena-table" tabindex="0" role="region" aria-label="Tabla 1"><table>
     <thead>
       <tr>
         <th>Tipo de úlcera</th>
@@ -224,7 +229,7 @@
         <td>Curas locales, analgesia</td>
       </tr>
     </tbody>
-  </table>
+  </table></div>
 
   <div class="leyenda">
     <h3>Leyenda de abreviaturas</h3>

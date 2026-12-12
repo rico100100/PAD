@@ -750,10 +750,10 @@ select.form-control {
   --color-accent-blue: #6BB6FF;
   
   /* Override design system colors with blue palette */
-  --color-primary: var(--color-primary-blue);
-  --color-primary-hover: var(--color-dark-blue);
+  --color-primary: var(--vena-accent);
+  --color-primary-hover: var(--vena-accent-hover);
   --color-primary-active: var(--color-dark-blue);
-  --color-background: var(--color-very-light-blue);
+  --color-background: var(--vena-bg);
   --color-surface: var(--color-white);
   --color-secondary: var(--color-light-blue);
   --color-secondary-hover: rgba(74, 144, 226, 0.15);
@@ -797,7 +797,7 @@ body {
 .header {
   text-align: center;
   padding: 40px 0;
-  background: linear-gradient(135deg, var(--color-primary-blue) 0%, var(--color-secondary-blue) 100%);
+  background: var(--vena-gradient);
   color: white;
   margin-bottom: 40px;
   border-radius: 0 0 20px 20px;

@@ -18,8 +18,8 @@
             display: block;
         }
         .nav-link.active {
-            background-color: #e0f2fe;
-            color: #0c4a6e;
+            background-color: var(--vena-hover);
+            color: var(--vena-navy);
             font-weight: 600;
         }
         .highlight {
@@ -50,8 +50,12 @@
         - Report Info: Extensive list of medical acronyms. Goal: Reference/Inform. Viz/Presentation: A searchable modal window. Interaction: A button opens the modal; a search bar filters the list. Justification: Provides a crucial, non-intrusive reference tool that improves usability without cluttering the main content areas.
     -->
     <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body class="bg-slate-50 text-slate-800">
+<body class="vena-module bg-slate-50 text-slate-800">
+  <div class="vena-module-bar" role="navigation" aria-label="Catálogo">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a>
+  </div>
 
     <div id="app" class="flex flex-col md:flex-row min-h-screen">
 
@@ -67,7 +71,7 @@
             <div class="mt-8">
                 <input type="search" id="search-input" placeholder="Buscar término..." class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500">
             </div>
-             <button id="acronyms-btn" class="mt-4 w-full bg-sky-600 text-white font-semibold py-2 px-4 rounded-lg hover:bg-sky-700 transition-colors">Ver Siglas</button>
+             <button id="acronyms-btn" class="mt-4 w-full bg-[var(--vena-accent)] text-white font-semibold py-2 px-4 rounded-lg hover:bg-sky-700 transition-colors">Ver Siglas</button>
         </aside>
 
         <button id="menu-toggle" class="md:hidden fixed top-4 left-4 z-30 p-2 bg-white rounded-md shadow-lg">

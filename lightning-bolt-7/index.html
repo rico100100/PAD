@@ -20,7 +20,7 @@
         }
         
         .gradient-hero {
-            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #60a5fa 100%);
+            background: var(--vena-gradient);
         }
         
         .fade-in {
@@ -87,9 +87,16 @@
                 transform: translateX(0);
             }
         }
+
+        body > .vena-module-bar + nav { position: sticky; }
+        section[id] { scroll-margin-top: 4rem; }
     </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body class="bg-gray-50 text-gray-900">
+<body class="vena-module bg-gray-50 text-gray-900">
+  <div class="vena-module-bar" role="navigation" aria-label="Catálogo">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a>
+  </div>
 
     <!-- Navigation -->
     <nav class="bg-white shadow-lg fixed w-full top-0 z-50 transition-all duration-300">
@@ -262,7 +269,7 @@
             
             <div class="bg-white rounded-2xl shadow-2xl overflow-hidden mb-8 fade-in">
                 <div class="overflow-x-auto">
-                    <table class="w-full">
+                    <div class="vena-table" tabindex="0" role="region" aria-label="Tabla 1"><table class="w-full">
                         <thead class="bg-blue-900 text-white">
                             <tr>
                                 <th class="px-4 sm:px-6 py-4 text-left text-sm sm:text-base font-semibold">Especificación</th>
@@ -307,7 +314,7 @@
                                 <td class="px-4 sm:px-6 py-4 text-gray-700 text-sm sm:text-base">Separator 7</td>
                             </tr>
                         </tbody>
-                    </table>
+                    </table></div>
                 </div>
             </div>
             
@@ -1072,7 +1079,7 @@
                 <h3 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-6 sm:mb-8">Información de Costos</h3>
                 
                 <div class="overflow-x-auto mb-6">
-                    <table class="w-full bg-white rounded-xl overflow-hidden shadow-lg">
+                    <div class="vena-table" tabindex="0" role="region" aria-label="Tabla 2"><table class="w-full bg-white rounded-xl overflow-hidden shadow-lg">
                         <thead class="bg-blue-900 text-white">
                             <tr>
                                 <th class="px-4 sm:px-6 py-4 text-left text-sm sm:text-base">Región/Referencia</th>
@@ -1089,7 +1096,7 @@
                                 <td class="px-4 sm:px-6 py-4 text-gray-700 text-sm sm:text-base">€3,000 - €5,500 EUR</td>
                             </tr>
                         </tbody>
-                    </table>
+                    </table></div>
                 </div>
                 
                 <div class="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-lg mb-6">

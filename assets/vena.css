@@ -1,0 +1,178 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+/* Identidad visual compartida por los módulos de Vena. */
+:root {
+  --vena-font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --vena-bg: #f3f6fa;
+  --vena-surface: #fff;
+  --vena-soft: #edf4f8;
+  --vena-hover: #dcecf2;
+  --vena-ink: #17283b;
+  --vena-muted: #526579;
+  --vena-navy: #18344d;
+  --vena-accent: #14657a;
+  --vena-accent-hover: #104e60;
+  --vena-border: #d6e1ea;
+  --vena-radius: 0.875rem;
+  --vena-gradient: linear-gradient(120deg, var(--vena-navy), var(--vena-accent-hover));
+  --vena-on-dark: #fff;
+  --vena-shadow: 0 1px 2px rgb(23 40 59 / 5%), 0 12px 32px rgb(23 40 59 / 7%);
+}
+
+html {
+  accent-color: var(--vena-accent);
+}
+
+html body,
+body :is(h1, h2, h3, .title, caption, .header__title),
+body :is(button, input, select, textarea) {
+  font-family: var(--vena-font);
+}
+
+body h1 {
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+body :is(h2, h3) {
+  letter-spacing: -0.02em;
+}
+
+body :is(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid #2899b4;
+  outline-offset: 3px;
+}
+
+.vena-table {
+  min-width: 0;
+  max-width: 100%;
+  background: var(--vena-surface);
+  overflow-x: auto;
+  margin-block: 1.25rem;
+  border: 1px solid var(--vena-border);
+  border-radius: var(--vena-radius);
+}
+
+.vena-table > table {
+  width: 100%;
+  min-width: 36rem;
+  max-width: none;
+  margin: 0;
+  border: 0;
+  border-collapse: collapse;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.vena-table :is(caption, thead) {
+  background: var(--vena-navy);
+  color: white;
+}
+
+.vena-table :is(th, td) {
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--vena-border);
+  vertical-align: top;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html, body, body :is(main, .scroll-smooth) {
+    scroll-behavior: auto !important;
+  }
+}
+
+.vena-module {
+  margin: 0;
+  background: var(--vena-bg);
+  color: var(--vena-ink);
+}
+
+.vena-module-bar {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  background: var(--vena-gradient);
+  color: var(--vena-on-dark);
+}
+
+.vena-module-bar > a {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  width: fit-content;
+  max-width: calc(100% - 2rem);
+  margin-inline-start: max(1rem, (100% - 74rem) / 2);
+  padding-block: 0.85rem;
+  border: 0;
+  color: inherit;
+  font: 650 0.95rem/1.4 var(--vena-font);
+  text-decoration: none;
+}
+
+.vena-module-bar > a:hover {
+  border: 0;
+  color: inherit;
+  text-decoration: underline;
+}
+
+.vena-module-bar > a:focus-visible {
+  outline-color: var(--vena-on-dark);
+}
+
+.vena-module :is(h1, .vena-page-title) {
+  font-size: clamp(1.65rem, 4vw, 2.55rem);
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+@media screen {
+  .vena-module {
+    overflow-wrap: anywhere;
+  }
+
+  .vena-module :is(img, video) {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .vena-module :is(input, select, textarea) {
+    max-width: 100%;
+  }
+
+  .vena-module > h1,
+  .vena-module > main > h1 {
+    color: var(--vena-navy);
+  }
+
+  .vena-module .vena-hero {
+    background: var(--vena-gradient);
+    color: var(--vena-on-dark);
+  }
+
+  .vena-module .vena-hero :is(h1, .vena-hero-text) {
+    color: inherit;
+  }
+
+  .vena-module .vena-panel {
+    background: var(--vena-surface);
+    border: 1px solid var(--vena-border);
+    border-radius: var(--vena-radius);
+    box-shadow: var(--vena-shadow);
+  }
+}
+
+@media print {
+  .vena-module-bar {
+    display: none !important;
+  }
+
+  .vena-table {
+    overflow: visible;
+  }
+
+  .vena-table > table {
+    min-width: 0;
+  }
+}

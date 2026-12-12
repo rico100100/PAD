@@ -20,7 +20,7 @@
         }
         
         .gradient-bg {
-            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 50%, #60a5fa 100%);
+            background: var(--vena-gradient);
         }
         
         .card-hover {
@@ -29,14 +29,14 @@
         
         .card-hover:hover {
             transform: translateY(-2px);
-            box-shadow: 0 10px 25px rgba(30, 64, 175, 0.15);
+            box-shadow: var(--vena-shadow);
         }
         
         .radio-custom {
             appearance: none;
             width: 20px;
             height: 20px;
-            border: 2px solid #3b82f6;
+            border: 2px solid var(--vena-accent);
             border-radius: 50%;
             outline: none;
             cursor: pointer;
@@ -45,8 +45,8 @@
         }
         
         .radio-custom:checked {
-            background-color: #3b82f6;
-            border-color: #1e40af;
+            background-color: var(--vena-accent);
+            border-color: var(--vena-accent-hover);
         }
         
         .radio-custom:checked::before {
@@ -143,8 +143,12 @@
             align-items: center;
         }
     </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body class="bg-gray-50">
+<body class="vena-module bg-gray-50">
+  <div class="vena-module-bar" role="navigation" aria-label="Catálogo">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a>
+  </div>
     <!-- Header Section -->
     <header class="gradient-bg text-white py-12 md:py-16 shadow-lg">
         <div class="container mx-auto px-4 md:px-6">

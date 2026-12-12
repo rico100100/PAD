@@ -16,21 +16,21 @@
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #f8fafc; /* slate-50 */
+            background-color: var(--vena-bg); /* slate-50 */
         }
         .tab-active {
-            border-color: #0095DA;
-            color: #0095DA;
+            color: var(--vena-on-dark);
+            border-color: var(--vena-hover);
             font-weight: 600;
         }
         .tab-inactive {
             border-color: transparent;
-            color: #475569; /* slate-600 */
+            color: var(--vena-hover);
         }
         .section-card {
             background-color: white;
-            border-radius: 0.75rem;
-            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            border-radius: var(--vena-radius);
+            box-shadow: var(--vena-shadow);
             padding: 1.5rem;
             margin-bottom: 1.5rem;
             transition: all 0.3s ease-in-out;
@@ -38,22 +38,22 @@
         .section-title {
             font-size: 1.5rem;
             font-weight: 700;
-            color: #1e293b; /* slate-800 */
+            color: var(--vena-navy); /* slate-800 */
             margin-bottom: 1rem;
-            border-bottom: 2px solid #e2e8f0; /* slate-200 */
+            border-bottom: 2px solid var(--vena-border); /* slate-200 */
             padding-bottom: 0.5rem;
         }
         .brand-text {
-            color: #0095DA;
+            color: var(--vena-accent);
         }
         .brand-bg {
-            background-color: #0095DA;
+            background-color: var(--vena-accent);
         }
         .brand-border {
-            border-color: #0095DA;
+            border-color: var(--vena-accent);
         }
         .step-number {
-            background-color: #0095DA;
+            background-color: var(--vena-accent);
             color: white;
             border-radius: 9999px;
             width: 2.5rem;
@@ -75,12 +75,16 @@
             max-height: 50vh;
         }
     </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body class="text-slate-700">
+<body class="vena-module text-slate-700">
+  <div class="vena-module-bar" role="navigation" aria-label="Catálogo">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a>
+  </div>
 
-    <header class="bg-white shadow-md sticky top-0 z-50">
+    <header class="vena-hero bg-white shadow-md sticky top-0 z-50">
         <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4">
-            <h1 class="text-2xl md:text-3xl font-bold text-slate-800">Guía de Experto: Stent Biomimético <span class="brand-text">SUPERA™</span></h1>
+            <h1 class="text-2xl md:text-3xl font-bold text-slate-800">Guía de Experto: Stent Biomimético <span>SUPERA™</span></h1>
             <p class="text-sm text-slate-500 mt-1">Por un Cirujano Vascular y Endovascular con +10 años de experiencia</p>
         </div>
     </header>
@@ -133,7 +137,7 @@
                                 <h3 class="font-bold text-lg text-slate-800">Preparación de la Lesión y Selección del Dispositivo</h3>
                                 <p class="mt-1">Es mandatorio realizar una <strong class="text-slate-800">predilatación agresiva</strong> de la lesión con un balón de angioplastia de tamaño nominal igual al diámetro del vaso de referencia. El vaso debe estar preparado para aceptar el diámetro externo del stent. La antiagregación dual (AAS + Clopidogrel) es estándar.</p>
                                 <div class="mt-4 overflow-x-auto">
-                                    <table class="w-full text-sm text-left">
+                                    <div class="vena-table" tabindex="0" role="region" aria-label="Tabla 1"><table class="w-full text-sm text-left">
                                         <thead class="bg-slate-100 text-slate-600 uppercase">
                                             <tr>
                                                 <th scope="col" class="px-6 py-3 rounded-l-lg">Diámetro Stent Etiquetado</th>
@@ -146,7 +150,7 @@
                                             <tr class="border-b"><td class="px-6 py-4 font-medium">6.5 mm</td><td class="px-6 py-4">5.5 - 6.0 mm</td><td class="px-6 py-4">6.0 mm</td></tr>
                                             <tr><td class="px-6 py-4 font-medium">7.5 mm</td><td class="px-6 py-4">6.5 - 7.0 mm</td><td class="px-6 py-4">7.0 mm</td></tr>
                                         </tbody>
-                                    </table>
+                                    </table></div>
                                 </div>
                             </div>
                         </div>
@@ -270,7 +274,7 @@
                     <h2 class="section-title">Comparación con Stents Convencionales</h2>
                      <p class="mb-4">La arquitectura del SUPERA™ lo diferencia fundamentalmente de los stents de nitinol cortados con láser.</p>
                     <div class="overflow-x-auto">
-                         <table class="w-full text-sm text-left">
+                         <div class="vena-table" tabindex="0" role="region" aria-label="Tabla 2"><table class="w-full text-sm text-left">
                              <thead class="bg-slate-100 text-slate-600 uppercase">
                                  <tr>
                                      <th class="px-6 py-3 rounded-l-lg">Característica</th>
@@ -285,7 +289,7 @@
                                  <tr class="border-b"><td class="px-6 py-4 font-medium">Flexibilidad</td><td class="px-6 py-4 brand-border border-x-2">Biomimética, se adapta al vaso</td><td class="px-6 py-4">Limitada, puede deformarse ("kinking")</td></tr>
                                  <tr class="border-b"><td class="px-6 py-4 font-medium">Despliegue</td><td class="px-6 py-4 brand-border border-x-2">Activo, requiere técnica precisa</td><td class="px-6 py-4">Pasivo, autoexpansible</td></tr>
                              </tbody>
-                         </table>
+                         </table></div>
                      </div>
                 </div>
                 <div class="section-card">
